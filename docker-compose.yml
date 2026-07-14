@@ -1,0 +1,9 @@
+services:
+
+  postgres:
+
+  redis:
+
+  backend:
+
+  nginx:
